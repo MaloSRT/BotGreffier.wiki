@@ -1,1 +1,1 @@
-[Liste des commandes du bot](https://msrt.ml/botgreffier/commandes)
+[Liste des commandes du bot](https://msrt.../botgreffier/commandes)
